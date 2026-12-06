@@ -1,5 +1,41 @@
 Device Changelogs
 
+Date - 05-12-2026
+- Synced with the latest RisingOS Revived sources (new lockscreen styles and motions, better glass rendering, customizable volume steps for media, ring and notifications, extra key actions such as quick tap, power menu and contextual search, flashlight slider animation, custom emoji fonts, blur behind dialogs and toasts with per-app exclusion, air quality in the weather client)
+- Camera: Updated to Leica Camera 6.2 (1+6.2.000360.1) with the new Leica interface
+- Camera: Live photo support
+- Camera: Up to 60x digital zoom (camera HAL limit, also available to other camera apps)
+- Camera: "Modded by acerhizm" settings ported to 6.2 - features 6.2 already has natively were removed from the mod, India beauty filters added back (off by default), theme colour follows Monet correctly
+- Camera: Any app can now be used to pick the custom shutter image
+- Camera: Usage reporting, MiSight events and the self-upgrade check are disabled
+- Camera: Fixed swapped colours (blue shown as orange) in some photos
+- Kernel: Updated to Linux 6.6.163 (android15-6.6-lts)
+- Kernel: KernelSU-Next updated (SUSFS 2.4.0), SukiSU-Nova support, nomount 2.3.1, vorpal cpufreq governor 2.3
+- Kernel: Container support (SYSVIPC and namespaces) for Droidspaces
+- Kernel: Performance and stability backports (scheduler, memory compaction, binder, zsmalloc, futex, eventpoll, networking, ARM64 copy and crypto routines)
+- Kernel: Camera, audio, video and Bluetooth driver security and memory leak fixes
+- Charging: Bypass charging - when the charge limit is reached the phone runs from the charger and the battery stops charging
+- Power: Wakelock blocker never blocks important wake-ups, fixed a wake-up timer leak
+- Thermal: Thermal mode changes are applied immediately
+- Display: Smoother AOD (30 Hz is now reserved for always-on display only)
+- Display: Fixed CPU cores staying at max frequency on static screens
+- Display: Dolby Vision videos no longer fall back to GPU composition, and streaming apps now see Dolby Vision HDR support
+- Display: LiveDisplay picture adjustment (hue, saturation, intensity, contrast)
+- Display: Fixed the screen not restoring correctly after leaving AOD
+- Display: Fixed the screen sometimes staying black after it turned off (sensor service hang)
+- Audio: Spatial audio toggle now available
+- Audio: Fixed low-latency recording in games and apps using AAudio/OpenSL ES (BGMI and others)
+- Audio: Fixed an audio HAL crash during AAC Bluetooth playback and when switching between Bluetooth and speaker
+- Audio: Fixed audio HAL crashes when an effect is applied to a closed stream
+- Dolby: Material 3 Expressive UI polish
+- Bluetooth: The phone can act as a Bluetooth keyboard/mouse (HID device profile)
+- GPS: SUPL, LPP, XTRA and LOWI configs aligned with stock
+- HDR: Updated HDR10+ blobs (OS3.0.4.0)
+- XiaomiParts: Apps with a saved per-app setting (refresh rate, resolution, thermal) are listed first
+- Faster boot: no more waits for DSP nodes that 6.6 doesn't create
+- Removed unused services, debug kernel modules and blobs (QTI VM manager, thermal-engine-v2, DSPVolumeSynchronizer)
+- Less log spam
+
 Date - 13-11-2026
 - Kernel: Moved to Linux 6.6 (android15-6.6, November 2026 security patch) - the whole device was ported to the new kernel with nothing left behind: KernelSU-Next, charging, display, audio, camera and XiaomiParts features all carried over
 - Display: Hardware overlay composition now works on Waipio, so layers no longer all fall back to the GPU
