@@ -1,3 +1,7 @@
+=========06/12/2026===========
+- bunch of features added- austineyoung2000
+- source updates
+
 =========19/11/2026===========
 - initial Android 17 build
 

@@ -1,3 +1,10 @@
+=========06/12/2026===========
+- bunch of features added- austineyoung2000
+- source updates
+- fixed statusbar icon alignment
+- fixed battery in about device - austineyoung2000
+- pixel extra parts updated
+
 =========19/11/2026===========
 - Pixel Extra Parts updated
 - source updates
