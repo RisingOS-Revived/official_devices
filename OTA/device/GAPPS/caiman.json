@@ -4,18 +4,19 @@
 			"maintainer": "vilckindima",
 			"oem": "Google",
 			"device": "caiman",
-			"filename": "RisingOS-9-261115-1510-GAPPS-OFFICIAL-caiman-ota.zip",
-			"download": "https://sourceforge.net/projects/risingos-revived/files/9.x/GAPPS/caiman/RisingOS-9-261115-1510-GAPPS-OFFICIAL-caiman-ota.zip/download",
-			"timestamp": 1794755056,
-			"md5": "6fb7535dbe0233a1a566bb6445e82945",
-			"sha256": "f6d4e017cbf7c60435a5c522ff88c5b3a1aea993022f54a8d41fb2d71bb69ec2",
-			"size": 3719550890,
+			"filename": "RisingOS-9-261210-1904-GAPPS-OFFICIAL-caiman-ota.zip",
+			"download": "https://sourceforge.net/projects/risingos-revived/files/9.x/GAPPS/caiman/RisingOS-9-261210-1904-GAPPS-OFFICIAL-caiman-ota.zip/download",
+			"timestamp": 1796929360,
+			"md5": "0f9e3605399b6ab08acaa13cbf8de01f",
+			"sha256": "07e319b4889ae9255b359e80978a8ed61f3dd0c8544c7c1d98269a60ba0be043",
+			"size": 3694587208,
 			"version": "9-elefthería",
 			"buildtype": "STABLE",
 			"forum": "",
 			"recovery": "https://sourceforge.net/projects/risingos-revived/files/9.x/GAPPS/caiman/IMGs/",
 			"paypal": "",
-			"telegram": "https://t.me/+h4k50_zwx6NkNTYx"
+			"telegram": "https://t.me/+h4k50_zwx6NkNTYx",
+			"download_alt": "https://drive.google.com/open?id=1_5Qu4vokObSt4g5XtKscIRwqftpKyxXg"
 		}
 	]
 }

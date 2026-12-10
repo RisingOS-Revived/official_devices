@@ -4,18 +4,19 @@
 			"maintainer": "vilckindima",
 			"oem": "Google",
 			"device": "komodo",
-			"filename": "RisingOS-9-261115-1423-GAPPS-OFFICIAL-komodo-ota.zip",
-			"download": "https://sourceforge.net/projects/risingos-revived/files/9.x/GAPPS/komodo/RisingOS-9-261115-1423-GAPPS-OFFICIAL-komodo-ota.zip/download",
-			"timestamp": 1794752372,
-			"md5": "a91a517fae822e4675294be95b451ccb",
-			"sha256": "7ec7050607fdaeda8ac72902f2d32d1d7d5105f5f77c3f1fe48b39313eecbb89",
-			"size": 3719953181,
+			"filename": "RisingOS-9-261210-1824-GAPPS-OFFICIAL-komodo-ota.zip",
+			"download": "https://sourceforge.net/projects/risingos-revived/files/9.x/GAPPS/komodo/RisingOS-9-261210-1824-GAPPS-OFFICIAL-komodo-ota.zip/download",
+			"timestamp": 1796926939,
+			"md5": "87ad80ea49517f6c2b796f86f909805d",
+			"sha256": "63990977329d95b8986761fd665ffd36e48dec3e85fe345bb7b8e42e93635d50",
+			"size": 3695055707,
 			"version": "9-elefthería",
 			"buildtype": "STABLE",
 			"forum": "",
 			"recovery": "https://sourceforge.net/projects/risingos-revived/files/9.x/GAPPS/komodo/IMGs/",
 			"paypal": "",
-			"telegram": "https://t.me/+h4k50_zwx6NkNTYx"
+			"telegram": "https://t.me/+h4k50_zwx6NkNTYx",
+			"download_alt": "https://drive.google.com/open?id=1ZCWcQfrRHj5yPGza-4N1VHIRDcGbTy1p"
 		}
 	]
 }
