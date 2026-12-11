@@ -1,3 +1,12 @@
+=========11/12/2026==========
+* Updated kernel to 5.4.305 LTS**
+* Increase mic gain
+* Disable legacy nearby presence broadcasts
+* Don't pin camera app to save memory
+* Update audio profile, basede on fogos_g and others new sm6375 devices
+* Import somes media blobs from fogos_g
+* Import display blobs from fogos_g
+
 =========13/11/2026==========
 * New DT
 * Existing features (device-side) maintained **
