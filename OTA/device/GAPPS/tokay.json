@@ -4,18 +4,19 @@
 			"maintainer": "vilckindima",
 			"oem": "Google",
 			"device": "tokay",
-			"filename": "RisingOS-9-261115-1551-GAPPS-OFFICIAL-tokay-ota.zip",
-			"download": "https://sourceforge.net/projects/risingos-revived/files/9.x/GAPPS/tokay/RisingOS-9-261115-1551-GAPPS-OFFICIAL-tokay-ota.zip/download",
-			"timestamp": 1794757625,
-			"md5": "48ce9cee22eb401aa98b6cfc277545f7",
-			"sha256": "1dcb13559861c126510df909fc97b45d19a1342bb9bf4432a5184d17d7a36f91",
-			"size": 3714335707,
+			"filename": "RisingOS-9-261210-1921-GAPPS-OFFICIAL-tokay-ota.zip",
+			"download": "https://sourceforge.net/projects/risingos-revived/files/9.x/GAPPS/tokay/RisingOS-9-261210-1921-GAPPS-OFFICIAL-tokay-ota.zip/download",
+			"timestamp": 1796930421,
+			"md5": "44117f2f2e30d7d8e9af21997cd0f643",
+			"sha256": "76a28cf779ae317a5f497b4be1440774486139ee54d928d1c992b56ed3af42ee",
+			"size": 3689374616,
 			"version": "9-elefthería",
 			"buildtype": "STABLE",
 			"forum": "",
 			"recovery": "https://sourceforge.net/projects/risingos-revived/files/9.x/GAPPS/tokay/IMGs/",
 			"paypal": "",
-			"telegram": "https://t.me/+h4k50_zwx6NkNTYx"
+			"telegram": "https://t.me/+h4k50_zwx6NkNTYx",
+			"download_alt": "https://drive.google.com/open?id=1rnGiqh6UAcmsYJIyQ0weoaNXkuNAVtY6"
 		}
 	]
 }
