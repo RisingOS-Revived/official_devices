@@ -3,6 +3,9 @@ Build type: Stable/Monthly
 Device name: POCO F4
 Device codename: munch
 Device maintainer: efeisot
+==========11/12/2026==========
+* December Security Patch
+
 ==========30/10/2026==========
 * Dolby Atmos integration changed under tree
 * October Security Patch
