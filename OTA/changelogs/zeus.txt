@@ -1,5 +1,27 @@
 Device Changelogs
 
+Date - 23-12-2026
+- Synced with the latest RisingOS Revived sources
+- December 2026 security patch
+- Lunaris Bar replaces Dynamic Island
+- Status bar burn-in protection
+- Kernel updated to 6.6.164 LTS
+- KernelSU Next v3.4.2, SusFS v2.4.0, BBG, NoMount, Ntsync, Droidspaces, IPSet, LRNG, BORE, BBRplus, LZ4KD ZRAM, MGLRU, ThinLTO
+- GPU driver updated to 891.17.3h from Honor Magic 9 Pro Max
+- Added Snapdragon Game Engine (QGPE) with a switch in XiaomiParts
+- Game Engine stops boosting when the phone gets hot
+- Added Qualcomm BoostFramework, PowerOpt and Learning Module
+- GPU is no longer capped at 640 MHz in Game and Performance profiles
+- Reworked CPU and GPU boosts for scrolling and app launches
+- Fixed frame drops while scrolling and in the app drawer
+- Improved auto brightness
+- Fixed Auto HBM turning off high brightness by mistake
+- Added Battery Health and Network screens to XiaomiParts
+- Added webcam support
+- Removed unnecessary waits during boot
+- Fixed many background service and permission errors
+- Less log spam
+
 Date - 05-12-2026
 - Synced with the latest RisingOS Revived sources (new lockscreen styles and motions, better glass rendering, customizable volume steps for media, ring and notifications, extra key actions such as quick tap, power menu and contextual search, flashlight slider animation, custom emoji fonts, blur behind dialogs and toasts with per-app exclusion, air quality in the weather client)
 - Camera: Updated to Leica Camera 6.2 (1+6.2.000360.1) with the new Leica interface
