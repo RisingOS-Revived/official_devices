@@ -1,6 +1,6 @@
 # RisingOS Revived Installation Instructions for zeus
 
-**Maintainer:** [acerhizm](https://t.me/acerhizm) | [Support group](https://t.me/acerbuilds) | [GitHub](https://github.com/acerhizmq)
+**Maintainer:** [acerhizm](https://t.me/acerhizm) | [Support group](https://t.me/acerbuilds) | [GitHub](https://github.com/acersx)
 
 **Device:** Xiaomi 12 Pro (zeus)
 
