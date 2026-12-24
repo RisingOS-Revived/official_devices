@@ -11,7 +11,7 @@ Date - 22-12-2026
 - Restored the 0.6x ultra-wide button
 - Removed camera features the hardware can't run
 - Kernel updated to 5.4.305 LTS
-- KernelSU updated, SusFS v1.5.5, Droidspaces, IPSet, BBR
+- KernelSU updated with multiple manager support, SusFS v1.5.5, Droidspaces, IPSet, BBR
 - 100+ kernel security and stability fixes
 - Per-app kernel version spoofing for better root hiding
 - Fixed a KernelSU memory leak
