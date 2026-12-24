@@ -63,3 +63,10 @@ Device maintainer: Lunark :3
 * Includes Dolby Atmos
 * Includes HyperOS Camera
 * Clean Flash Required!!!
+
+==== Update 9.0 23th December 2026 ====
+* Initial Android 17 Release (**RisingOS Revived 9.0 elefthería**)
+* Firmware and blobs: HyperOS 3 (OS3.0.306.0.WNKMIXM)
+* Camera: MIUI Camera
+* Audio: Dolby Atmos
+* Kernel: Upstream 5.15.227

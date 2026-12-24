@@ -3,11 +3,11 @@
 **Maintainer:** [Lunark :3](https://t.me/PocoF6ProSupport) | @ByteWave1014
 
 # Preparation
-* Flash the Firmware OS2.0.207.0.VNKMIXM
+* Flash the Firmware OS3.0.306.0.WNKMIXM
 
 ### Required Recovery
 
-* Download the needed recovery from [download page](https://sourceforge.net/projects/risingos-revived/files/8.x/GAPPS/vermeer/IMGs/recovery.img/download)
+* Download the needed recovery from [download page](https://sourceforge.net/projects/risingos-revived/files/9.x/GAPPS/vermeer/IMGs/recovery.img/download)
 
 * Required device recovery for first-time flash:
   * recovery.img
