@@ -1,5 +1,26 @@
 Device Changelogs
 
+Date - 22-12-2026
+- Synced with the latest RisingOS Revived sources
+- December 2026 security patch
+- Lunaris Bar replaces Dynamic Island
+- Status bar burn-in protection
+- Leica Camera updated to 6.2, ported from Xiaomi 12 Pro
+- New Leica interface
+- Added "Modded by acerhizm" camera settings
+- Restored the 0.6x ultra-wide button
+- Removed camera features the hardware can't run
+- Kernel updated to 5.4.305 LTS
+- KernelSU updated with multiple manager support, SusFS v1.5.5, Droidspaces, IPSet, BBR
+- 100+ kernel security and stability fixes
+- Per-app kernel version spoofing for better root hiding
+- Fixed a KernelSU memory leak
+- Fixed failed display brightness commands
+- Fixed brightness timing when the refresh rate changes
+- Tuned animations and screen composition
+- Apps can no longer read IMEI and serial number from system properties
+- Default hotspot name now matches stock
+
 Date - 25-10-2026
 - Initial Android 17 Release (**RisingOS Revived 9.0 elefthería**)
 - New maintainer: acerhizm

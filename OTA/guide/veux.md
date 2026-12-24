@@ -1,6 +1,6 @@
 # RisingOS Revived Installation Instructions for veux
 
-**Maintainer:** [acerhizm](https://t.me/acerhizm) | [Support group](https://t.me/acerbuilds) | [GitHub](https://github.com/acerhizmq)
+**Maintainer:** [acerhizm](https://t.me/acerhizm) | [Support group](https://t.me/acerbuilds) | [GitHub](https://github.com/acersx)
 
 **Device:** Redmi Note 11 Pro 5G / Redmi Note 11E Pro / POCO X4 Pro 5G (veux)
 
